@@ -1,3 +1,6 @@
+> **简体中文汉化**：[`README.zh-CN.md`](README.zh-CN.md) ｜ [下载汉化完整包](https://github.com/jasperwang614/Kino/releases/tag/v0.14.1-zhCN)
+> 本 fork 相对上游仅新增 `localization/zh_CN.lua` 与中文说明，未改动任何游戏逻辑与素材。
+
 # Balatro Goes Kino V0.14.1:
 
 By Ice/IcyEthics
