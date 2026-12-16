@@ -1,3 +1,5 @@
+-- Kino zh_CN localization
+-- Updated: 2026-12-17, for Kino v0.9.4g
 return {
     descriptions = {
         Joker = {
@@ -6,11 +8,12 @@ return {
                 name = "吸血鬼",
                 text = {
                     "{C:Drain}吸取{}计分牌的{c:attention}强化牌",
-                    "每吸取一张{c:attention}强化牌{}",
-                    "并获得 {X:mult,C:white}x#1#{}倍率",
-                    "{C:inactive}（当前为{X:mult,C:white}x#2#{C:inactive}倍率）",
+                    "每吸取一张{c:attention}强化牌{}，便获得",
+                    "{X:mult,C:white}x#1#{}倍率",
+                    "{C:inactive}（当前为{X:mult,C:white}x#2#{C:inactive}倍率）"
                 },
             },
+
             -- Kino Jokers
             j_kino_6_underground = {
                 name = "鬼影特攻",
@@ -316,12 +319,13 @@ return {
             j_kino_baby_driver = {
                 name = "极盗车神",
                 text = {
-                    "若一张计分牌",
-                    "与一张牌相邻",
-                    "该牌与其{C:attention}点数相邻",
-                    "则其给予等同于{C:attention}x1{}点数的{C:chips}筹码{}{}"
-                }
+                    "若一张计分牌旁边有一张",
+                    "{C:attention}点数相邻{}的牌",
+                    "则它给予等同于其点数",
+                    "{C:attention}x1{}倍的{C:chips}筹码{}"
+                },
             },
+
             j_kino_baby_geniuses = {
                 name = "天才宝贝",
                 text = {
@@ -336,7 +340,7 @@ return {
                     "当{C:attention}盲注{}选定后",
                     "若该盲注为{C:attention}Boss盲注",
                     "则改为生成#1#张{C:attention}蝙蝠侠小丑牌",
-                    "{C:inactive}（必须有空位）{}{}{}"
+                    "{C:inactive}（必须有空位）"
                 },
                 unlock = {
                     "携带{C:attention}五个{}蝙蝠侠小丑赢下一局"
@@ -394,17 +398,22 @@ return {
             j_kino_batman_forever = {
                 name = "永远的蝙蝠侠",
                 text = {
-                    {"当你打出一手牌时",
-                    "获得{C:attention}+#2#{}点充能",
-                    "{C:inactive}（当前为#1#点充能）"},
-                    {"消耗{C:attention}#3#{}点充能来添加{C:attention}罗宾贴纸",
-                    "到右侧的小丑牌上{}"}
+                    {
+                        "当你打出一手牌时，",
+                        "获得{C:attention}#2#{}点充能",
+                        "{C:inactive}（当前为#1#点充能）"
+                    },
+                    {
+                        "消耗{C:attention}#3#{}点充能，为右侧的",
+                        "小丑牌添加{C:attention}罗宾贴纸"
+                    }
                 },
                 unlock = {
                     "携带一个{C:attention}蝙蝠侠小丑",
                     "赢下一局"
-                }
+                },
             },
+
             j_kino_batman_killing_joke = {
                 name = "蝙蝠侠：致命玩笑",
                 text = {
@@ -568,20 +577,23 @@ return {
                 --     "{C:inactive}(Currently: {X:chips,C:white}X#2#{C:inactive} Chips, {X:mult,C:white}X#1#{C:inactive} Mult)"
                 -- },
                 text = {
-                    {"{C:mult}+#1#{}倍率，牌组中",
-                    "每有一个{C:Drain}血计数",
-                    "{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）"},
                     {
-                        "摧毁右侧的{C:attention}小丑牌",
-                        "并将等同于其数值的{C:drain}血计数",
-                        "放入你的牌组{}{}{}"
+                        "{C:mult}+#1#{}倍率，牌组中",
+                        "每有一个{C:Drain}血计数",
+                        "{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）"
+                    },
+                    {
+                        "摧毁右侧的{C:attention}小丑牌，",
+                        "并将等同于其{C:attention}售价{}的",
+                        "{C:drain}血计数{}放入牌组"
                     }
                 },
                 unlock = {
                     "携带一个{C:Drain}吸血小丑",
-                    "赢下一局{}"
-                }
+                    "赢下一局"
+                },
             },
+
             j_kino_blade_runner = {
                 name = "银翼杀手",
                 text = {
@@ -672,7 +684,7 @@ return {
                 text = {
                     "每张计分的{C:hearts}红桃",
                     "给予{C:chips}+#2#{}筹码，每有一张",
-                    "其他计分的{C:hearts}红桃{}{}"
+                    "其他计分的{C:hearts}红桃"
                 }
             },
             j_kino_breakfast_club = {
@@ -707,12 +719,12 @@ return {
             j_kino_captain_blood = {
                 name = "铁血船长",
                 text = {
-                    "自上回合以来",
-                    "每获得 {C:money}$1#{}",
-                    "{C:mult}+#1#{}倍率",
+                    "自上回合以来每获得{C:money}$1{}，",
+                    "便给予{C:mult}+#1#{}倍率",
                     "{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）"
-                }
+                },
             },
+
             j_kino_cars_1 = {
                 name = "赛车总动员",
                 text = {
@@ -739,15 +751,15 @@ return {
                 name = "荒岛余生",
                 text = {
                     "若计分手牌为{C:attention}高牌",
-                    "用{C:chips}+#1#{}筹码升级每张计分牌",
-                    "每有一张未计分的牌{}"
+                    "则每有一张未计分的牌",
+                    "就用{C:chips}+#1#{}筹码升级每张计分牌"
                 },
                 unlock = {
-                    "进行一局游戏并获胜，",
-                    "初始牌组剩余不超过一半",
-                    ""
-                }
+                    "赢下一局，且结束时",
+                    "初始牌组剩余不超过一半"
+                },
             },
+
             j_kino_cat_people = {
                 name = "豹人",
                 text = {
@@ -819,30 +831,36 @@ return {
             j_kino_clerks_1 = {
                 name = "疯狂店员",
                 text = {
-                    "{C:mult}+#3#{}倍率，当",
-                    "合计为{C:attention}#2#{}的牌",
-                    "已计分",
+                    "{C:mult}+#3#{}倍率，若本次计分的",
+                    "牌{C:attention}点数之和{}为{C:attention}#2#",
                     "{C:inactive}（当前点数：{C:attention}#1#{C:inactive}）"
                 },
                 unlock = {
-                    "打出一手点数",
-                    "合计为 {C:attention}37{} 的牌"
-                }
+                    "打出一手{C:attention}点数",
+                    "之和为{C:attention}37{}的牌"
+                },
             },
+
             j_kino_clockwork_orange = {
                 name = "发条橙",
                 text = {
-                    {"{C:white,X:attention}激活{}：消耗{C:attention}充能{}来给予",
-                    "每点{C:attention}充能{X:mult,C:white}#2#X{}倍率",
-                    "{C:inactive}（当前为#1#点充能）"},
-                    {"每当一张牌被摧毁",
-                    "获得一点{C:attention}充能{}{}",},   
+                    {
+                        "{C:white,X:attention}激活{}：消耗{C:attention}充能{}来给予",
+                        "每消耗一点{C:attention}充能，",
+                        "{X:mult,C:white}#2#X{}倍率",
+                        "{C:inactive}（当前为#1#点充能）"
+                    },
+                    {
+                        "每当一张牌被摧毁，",
+                        "获得一点{C:attention}充能"
+                    }
                 },
                 unlock = {
                     "携带一个{C:attention}库布里克{}小丑",
                     "赢下一局"
-                }
+                },
             },
+
             j_kino_close_encounters = {
                 name = "第三类接触",
                 text = {
@@ -886,11 +904,11 @@ return {
             j_kino_commando = {
                 name = "魔鬼司令",
                 text = {
-                    "每张{C:attention}万能牌",
-                    "留在手牌中",
-                    "给予{C:mult}+#1#{}倍率{}"
-                }
+                    "每张留在手牌中的{C:attention}万能牌",
+                    "给予{C:mult}+#1#{}倍率"
+                },
             },
+
             j_kino_con_air = {
                 name = "空中监狱",
                 text = {
@@ -1084,7 +1102,7 @@ return {
                 name = "虎胆龙威",
                 text = {
                     "每张计分的{C:attention}动作牌",
-                    "给予{C:money}$#1#{}{}",
+                    "给予{C:money}$#1#",
                 },
                 unlock = {
                     "击败{C:attention}汉斯·格鲁伯{}"
@@ -1143,7 +1161,7 @@ return {
                     "{C:attention}卡牌"},
                     {"{C:white,X:Alien}释放{}：归还时附带",
                     "随机{C:attention}强化",
-                    "和{C:attention}版本{}{}{}"}
+                    "和{C:attention}版本"}
                 },
                 unlock = {
                     "使用 {C:attention}#2#{C:StrangePlanet}个陌生星球",
@@ -1167,11 +1185,11 @@ return {
             j_kino_double_dragon = {
                 name = "双截龙",
                 text = {
-                    "{C:chips}+#1#{}筹码",
-                    "每有一个{C:attention}对子",
-                    "留在手牌中"
-                }
+                    "{C:chips}+#1#{}筹码，",
+                    "每有一个留在手牌中的{C:attention}对子"
+                },
             },
+
             j_kino_double = {
                 name = "《双重人格》",
                 text = {
@@ -1273,11 +1291,11 @@ return {
             j_kino_easy_a = {
                 name = "《绯闻计划》",
                 text = {
-                    "每张{C:attention}A",
-                    "留在手牌中",
-                    "给予{C:chips}+#1#{}筹码{}"
-                }
+                    "每张留在手牌中的{C:attention}A",
+                    "给予{C:chips}+#1#{}筹码"
+                },
             },
+
             j_kino_ed_wood = {
                 name = "《艾德·伍德》",
                 text = {
@@ -1301,12 +1319,17 @@ return {
             j_kino_elephant_man = {
                 name = "《象人》",
                 text = {
-                    {"本回合每打出一手",
-                    "{C:chips}牌{}获得{C:chips}+#1#{}筹码"},
-                    {"本回合每使用一次",
-                    "{C:mult}弃牌{}获得{C:mult}+#2#{}倍率"}
-                }
+                    {
+                        "本回合每打出一次{C:chips}出牌{}，",
+                        "获得{C:chips}+#1#{}筹码"
+                    },
+                    {
+                        "本回合每使用一次{C:mult}弃牌{}，",
+                        "获得{C:mult}+#2#{}倍率"
+                    }
+                },
             },
+
             j_kino_elf = {
                 name = "《精灵总动员》",
                 text = {
@@ -1374,7 +1397,7 @@ return {
                     "若打出的手牌只有", 
                     "一张{C:attention}科幻片卡",
                     "将其升级一次",
-                    "每剩余一次{C:chips}出牌机会{}{}"
+                    "每剩余一次{C:chips}出牌机会"
                 },
                 unlock = {
                     "牌组中只带一张",
@@ -1651,15 +1674,15 @@ return {
                 name = "《小精灵》",
                 text = {
                     "{C:inactive,E:1}千万别把它们弄湿！{}",
-                    "每有一张留在手牌中的",
-                    "{C:attention}怪物牌",
-                    "未计分的牌给予{C:chips}+#1#{}筹码{}"
+                    "每有一张{C:attention}怪物牌{}留在手牌中，",
+                    "未计分的牌给予{C:chips}+#1#{}筹码"
                 },
                 unlock = {
-                    "携带至少 {C:attention}2{}张湿身小丑",
+                    "携带至少{C:attention}2{}张湿身小丑",
                     "赢得一局"
-                }
+                },
             },
+
             j_kino_grown_ups_1 = {
                 name = "《长大成人》",
                 text = {
@@ -1676,7 +1699,7 @@ return {
                     "获得{C:mult}+#1#{}倍率",
                     "每有一张{C:planet}星球牌",
                     "你拥有的每个{C:planet}星球牌",
-                    "{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）{}{}"
+                    "{C:inactive}（当前为{C:mult}+#2#{C:inactive}倍率）"
                 }
             },
             j_kino_guardians_of_the_galaxy_2 = {
@@ -1945,7 +1968,7 @@ return {
                         "出售本牌以",
                         "升级{C:attention}最常{}打出的牌型",
                         "每张{C:attention}已存入{}的{C:planet}星球牌",
-                        "{C:inactive}（当前为{C:attention}#1#{C:inactive}层）{}{}"
+                        "{C:inactive}（当前为{C:attention}#1#{C:inactive}层）"
                     }
                 },
                 unlock = {
@@ -1959,7 +1982,7 @@ return {
                     "每张留在手牌中的{C:attention}科幻片卡", 
                     "给予{X:mult,C:white}X1{}倍率",
                     "每级升级提高",
-                    "{X:mult,C:white} X#1# {}{}"
+                    "{X:mult,C:white} X#1# "
                 }
             },
             j_kino_iron_lady = {
@@ -2051,7 +2074,7 @@ return {
                     "若打出的手牌",
                     "含有{C:attention}A",
                     "或{C:attention}2",
-                    "升级一个{C:attention}随机{}牌型{}{}"
+                    "升级一个{C:attention}随机{}牌型"
                 }
             },
             j_kino_kiki_delivery = {
@@ -2158,12 +2181,12 @@ return {
             j_kino_lady_and_the_tramp = {
                 name = "《小姐与流浪汉》",
                 text = {
-                    "给予{C:attention}x#1#{}倍的",
-                    "{C:attention}最高{}与{C:attention}最低",
-                    "计分牌的{C:chips}筹码",
-                    "之差{}"
-                }
+                    "给予{C:attention}最高{}与{C:attention}最低{}",
+                    "计分牌{C:chips}筹码{}之差的",
+                    "{C:attention}x#1#{}倍"
+                },
             },
+
             j_kino_lethal_weapon = {
                 name = "《致命武器》",
                 text = {
@@ -2242,16 +2265,16 @@ return {
             j_kino_m3gan = {
                 name = "《梅根》",
                 text = {
-                    "使{C:attention}盲注{}要求降低#1#%",
-                    "每有一张{C:attention}科幻片卡",
-                    "留在手牌中，于",
-                    "{C:attention}最后一手{}{}",
+                    "于{C:attention}最后一手{}时，每有一张",
+                    "留在手牌中的{C:attention}科幻片卡，",
+                    "{C:attention}盲注{}要求便降低#1#%"
                 },
                 unlock = {
                     "在一局中升级",
                     "{C:attention}40{}张科幻片牌"
-                }
+                },
             },
+
             j_kino_mafiamamma = {
                 name = "《黑帮老妈》",
                 text = {
@@ -2271,7 +2294,7 @@ return {
                     "你完整牌组中每有一张",
                     "{C:attention}神秘牌", 
                     "获得{C:money}$#1#",
-                    "{C:inactive}（当前为{C:money}$#2#{C:inactive}）{}{}"
+                    "{C:inactive}（当前为{C:money}$#2#{C:inactive}）"
                 }
             },
             j_kino_mamma_mia_1 = {
@@ -2290,7 +2313,7 @@ return {
                 },
                 {
                     "其他留在手牌中的{C:attention}K",
-                    "给予{C:mult}+#2#{}倍率{}{}"
+                    "给予{C:mult}+#2#{}倍率"
                 }}
             },
             j_kino_man_who_laughs = {
@@ -2361,24 +2384,25 @@ return {
             j_kino_meet_the_parents = {
                 name = "《拜见岳父大人》",
                 text = {
-                    "每有留在手牌中的一张",
-                    "与其花色相同的{C:attention}人头牌",
-                    "{C:attention}非人头牌{}给予{C:chips}+#1#{}筹码{}"
+                    "每有一张与其花色相同的",
+                    "{C:attention}人头牌{}留在手牌中，",
+                    "{C:attention}非人头牌{}给予{C:chips}+#1#{}筹码"
                 },
                 unlock = {
                     "携带一张{C:attention}罗伯特·德尼罗{}小丑",
                     "赢得一局"
-                }
+                },
             },
+
             j_kino_megalopolis = {
                 name = "《大都会》（2024）",
                 text = {
-                    "每张计分的{C:clubs}梅花",
-                    "给予{C:chips}+#2#{}筹码",
-                    "每有一张其他",
-                    "计分的{C:clubs}梅花{}{}"
-                }
+                    "每张计分的{C:clubs}梅花{}给予",
+                    "{C:chips}+#2#{}筹码，每有一张",
+                    "其他计分的{C:clubs}梅花"
+                },
             },
+
             j_kino_memento = {
                 name = "《记忆碎片》",
                 text = {
@@ -2528,7 +2552,7 @@ return {
                 text = {
                     "提高一个随机{C:attention}小丑牌",
                     "的{C:money}售价{} {C:money}$#1#",
-                    "每次{C:green}刷新{}{}{}"
+                    "每次{C:green}刷新"
                 },
                 unlock = {
                     "拥有一个{C:attention}售价{}达到",
@@ -2623,7 +2647,7 @@ return {
                     "每吸取一个{C:attention}强化",},
                     {
                         "打出的每张{C:hearts}红桃",
-                        "在计分时给予{C:mult}+#1#{}倍率{}{}"
+                        "在计分时给予{C:mult}+#1#{}倍率"
                     }
                 },
                 unlock = {
@@ -2695,7 +2719,7 @@ return {
                     "若打出的手牌为{C:attention}对子",
                     "且含两张计分的{C:attention}恋爱牌",
                     "{C:Drain}吸取{}它们并获得{X:mult,C:white}X#2#{}倍率",
-                    "{C:inactive}（当前为{X:mult,C:white}X#1#{C:inactive}倍率）{}{}"
+                    "{C:inactive}（当前为{X:mult,C:white}X#1#{C:inactive}倍率）"
                 },
                 unlock = {
                     "{C:Drain}吸取{}一张{C:attention}爱情片牌{}"
@@ -2706,7 +2730,7 @@ return {
                 text = {
                     "每当你解开",
                     "{C:attention}图鉴",
-                    "生成一张{C:spectral}幻灵牌{}{}"
+                    "生成一张{C:spectral}幻灵牌"
                 },
                 unlock = {
                     "发现每一张{C:spectral}幻灵{}牌"
@@ -2764,7 +2788,7 @@ return {
                 name = "《保罗》",
                 text = {
                     "{C:attention}科幻片小丑牌",
-                    "强度提高{C:attention}#1#%{}{}"
+                    "强度提高{C:attention}#1#%"
                 },
                 unlock = {
                     "携带 {C:attention}5 {C:Sci-Fi}张科幻片{}小丑",
@@ -2799,7 +2823,7 @@ return {
                 text = {
                     "每张计分的{C:diamonds}方块", 
                     "给予{C:chips}+#2#{}筹码，每有一张",
-                    "其他计分的{C:diamonds}方块{}{}"
+                    "其他计分的{C:diamonds}方块"
                 }
             },
             j_kino_pinocchio_1940 = {
@@ -2862,7 +2886,7 @@ return {
                 name = "《加勒比海盗3：世界的尽头》",
                 text = {
                     "小丑牌给予等同于其{C:money}售价",
-                    "{C:attention}x#1#{}倍的{C:chips}筹码{}{}"
+                    "{C:attention}x#1#{}倍的{C:chips}筹码"
                 },
                 unlock = {
                     "携带一张{C:attention}海盗片{}小丑赢得一局",
@@ -2907,7 +2931,7 @@ return {
                     "剩余{C:red}弃牌{}次数的{C:attention}善行，并",
                     "在使用一次弃牌时",
                     "失去一点{C:attention}善行",
-                    "{C:inactive}（当前为{C:attention}#5#{C:inactive}/{C:attention}10{C:inactive}善行）{}{}{}"}
+                    "{C:inactive}（当前为{C:attention}#5#{C:inactive}/{C:attention}10{C:inactive}善行）"}
                 }
             },
             j_kino_poltergeist = {
@@ -2969,7 +2993,7 @@ return {
                 text = {
                     "在抽牌之后",
                     "再抽一张{C:attention}恋爱牌",
-                    "若手中只有1张{C:attention}恋爱牌{}{}",
+                    "若手中只有1张{C:attention}恋爱牌",
                 }
             },
             j_kino_princess_bride = {
@@ -3001,7 +3025,7 @@ return {
                         "有{C:green}#4#/#5#{}几率",
                         "重置本小丑牌的数值",
                         "每当使用一个{C:attention}消耗品",
-                        "几率提高{C:green}+1{}{}"
+                        "几率提高{C:green}+1"
                     }
                 },
                 unlock = {
@@ -3060,7 +3084,7 @@ return {
                 text = {
                     "将全部计分牌", 
                     "变为{C:attention}科幻片卡",
-                    "若打出的手牌为{C:attention}高牌{}{}",
+                    "若打出的手牌为{C:attention}高牌",
                 }
             },
             j_kino_rock = {
@@ -3163,7 +3187,7 @@ return {
                 text = {
                     "每张计分的{C:spades}黑桃", 
                     "给予{C:chips}+#2#{}筹码",
-                    "每有一张其他计分的{C:spades}黑桃{}{}",
+                    "每有一张其他计分的{C:spades}黑桃",
                 }
             },
             j_kino_seven_brides_for_seven_brothers = {
@@ -3453,7 +3477,7 @@ return {
                         "当本{C:attention}小丑牌{}被出售时",
                         "每{C:attention}#3#{}点充能",
                         "生成一张{C:attention}星球大战小丑牌",
-                        "{C:inactive}（必须有空位）{}{}"
+                        "{C:inactive}（必须有空位）"
                     }
                 },
                 unlock = {
@@ -3493,7 +3517,7 @@ return {
                     "摧毁右侧的{C:attention}小丑牌",
                     "用等同于其{C:attention}售价",
                     "的{X:mult,C:white}X#1#{}倍率升级",
-                    "{C:attention}计分牌{}{}"
+                    "{C:attention}计分牌"
                 },
                 unlock = {
                     "在对阵{C:attention}维达{}时落败"
@@ -3525,7 +3549,7 @@ return {
                 text = {
                     "给予{C:chips}+#1#{}筹码",
                     "使用{C:planet}星球牌{}时乘以{C:attention}x#2#",
-                    "打出一手牌时乘以{C:attention}x#3#{}{}"
+                    "打出一手牌时乘以{C:attention}x#3#"
                 },
                 unlock = {
                     "击败{C:attention}帕尔帕廷皇帝"
@@ -3634,7 +3658,7 @@ return {
                     { 
                         "当一张{C:attention}Q{}被转化时",
                         "施加的{C:mult}倍率计数{}数值",
-                        "提高{C:attention}1{}{}"
+                        "提高{C:attention}1"
                     }
                 }
             },
@@ -3645,7 +3669,7 @@ return {
                     "抽到一张{C:attention}Q",
                     "{C:mult}-#2#{}倍率，当",
                     "弃掉一张{C:attention}Q",
-                    "{C:inactive}（当前为{C:mult}+#3#{C:inactive}倍率）{}{}"
+                    "{C:inactive}（当前为{C:mult}+#3#{C:inactive}倍率）"
                 },
                 unlock = {
                     "牌组中没有任何",
@@ -3727,7 +3751,7 @@ return {
                         "{B:2,C:white}10{}：{C:mult}+#4#{}倍率",
                         "{B:3,C:white}30{}：{X:mult,C:white}x#5#{}倍率",
                         "{B:4,C:white}100{}：强度{C:attention}x#6#",
-                        "{B:5,C:white}250{}：强度{C:attention}x#7#{}{}{}",
+                        "{B:5,C:white}250{}：强度{C:attention}x#7#",
                     }
                 }
             },
@@ -4225,7 +4249,7 @@ return {
                     "获得一点{C:attention}充能",
                     "使{C:attention}Boss盲注{}要求降低",
                     "至{C:attention}#1#%{}，每点使用的{C:attention}充能",
-                    "{C:inactive}（当前为{C:attention}#2#{C:inactive}层）{}{}"
+                    "{C:inactive}（当前为{C:attention}#2#{C:inactive}层）"
                 },
                 unlock = {
                     "携带一张{C:attention}芬奇{}小丑",
@@ -4255,7 +4279,7 @@ return {
                 text = {
                     "每{C:attention}第3次{}你触发",
                     "{C:mult}+倍率{}或{X:mult,C:white}x倍率",
-                    "将其转为{X:mult,C:white}x倍率{}或{X:dark_edition,C:white}^倍率{}{}"
+                    "将其转为{X:mult,C:white}x倍率{}或{X:dark_edition,C:white}^倍率"
                 }
             },
             j_kino_beemovie = {
@@ -4304,7 +4328,7 @@ return {
                     "每张{C:attention}人头牌",
                     "留在手牌中",
                     "给予{X:mult,C:white}X1{} + {X:mult,C:white}X#1#{}倍率",
-                    "每有一张计分的{C:attention}Q{}{}"
+                    "每有一张计分的{C:attention}Q"
                 },
                 unlock={
                     "{E:1,s:1.3}?????",
@@ -4317,7 +4341,7 @@ return {
                     "摧毁一个未激活的{C:Confection}零食",
                     "并{C:attention}升级", 
                     "之后每个{C:Confection}零食",
-                    "的数值{C:attention}+#1#{}{}"
+                    "的数值{C:attention}+#1#"
                 },
                 unlock={
                     "{E:1,s:1.3}?????",
@@ -4384,7 +4408,7 @@ return {
                     {"当你选定盲注时，",
                     "每有一张你牌组中的{C:Superhero}超级英雄卡",
                     "放置#1#个{C:attention}重触发计数",
-                    "到其上和牌组中另一张随机牌上{}{}{}"},
+                    "到其上和牌组中另一张随机牌上"},
                 },
                 unlock={
                     "{E:1,s:1.3}?????",
@@ -6335,7 +6359,7 @@ return {
                 text = {
                     "给一张{C:attention}人头牌{}放置 {C:attention}#3#{C:red}个眩晕计数，",
                     "使{C:attention}盲注{}要求降低",
-                    "{C:attention}#2#%{}{}"
+                    "{C:attention}#2#%"
                 }
             },
             c_kino_high_noon = {
@@ -8240,7 +8264,7 @@ return {
                     "或装入兼容的{C:attention}小丑",
                     "为其{C:Bullet}装填",
                     "",
-                    "{C:inactive}（当前为{C:attention}#1#{C:inactive}/{C:attention}24{C:inactive} 颗子弹）{}{}"
+                    "{C:inactive}（当前为{C:attention}#1#{C:inactive}/{C:attention}24{C:inactive} 颗子弹）"
                 }
             }
         },
